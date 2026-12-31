@@ -10,7 +10,7 @@ Say Hello, I don't bite!
 
 #### 👷 Check out what I'm currently working on
 
-- [meshtastic/device-ui](https://github.com/meshtastic/device-ui) - meshtastic device-ui library (2 months ago)
+- [meshtastic/device-ui](https://github.com/meshtastic/device-ui) - meshtastic device-ui library (3 months ago)
 - [mopidy/website](https://github.com/mopidy/website) - The Mopidy project&#39;s website, excluding docs (3 months ago)
 - [witnessmenow/ESP32-Cheap-Yellow-Display](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display) - Building a community around a cheap ESP32 Display with a touch screen (3 months ago)
 - [caronc/apprise](https://github.com/caronc/apprise) - Apprise - Push Notifications that work with just about every platform! (4 months ago)
@@ -26,7 +26,7 @@ Say Hello, I don't bite!
 
 #### 🔭 Latest releases I've contributed to
 
-- [caronc/apprise](https://github.com/caronc/apprise) ([v2.4.0](https://github.com/caronc/apprise/releases/tag/v2.4.0), 3 weeks ago) - Apprise - Push Notifications that work with just about every platform!
+- [caronc/apprise](https://github.com/caronc/apprise) ([v2.5.0](https://github.com/caronc/apprise/releases/tag/v2.5.0), today) - Apprise - Push Notifications that work with just about every platform!
 
 #### 📜 My recent blog posts
 
